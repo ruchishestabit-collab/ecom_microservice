@@ -1,0 +1,28 @@
+export declare enum RedisChannels {
+    USER_CREATED = "user:created",
+    USER_UPDATED = "user:updated",
+    USER_DELETED = "user:deleted",
+    USER_VERIFIED = "user:verified",
+    PRODUCT_CREATED = "product:created",
+    PRODUCT_UPDATED = "product:updated",
+    PRODUCT_DELETED = "product:deleted",
+    PRODUCT_PRICE_CHANGED = "product:price:changed",
+    INVENTORY_UPDATED = "inventory:updated",
+    INVENTORY_LOW = "inventory:low",
+    INVENTORY_OUT_OF_STOCK = "inventory:out_of_stock",
+    INVENTORY_RESTOCKED = "inventory:restocked",
+    ORDER_CREATED = "order:created",
+    ORDER_UPDATED = "order:updated",
+    ORDER_CANCELLED = "order:cancelled",
+    ORDER_COMPLETED = "order:completed",
+    ORDER_PAYMENT_PENDING = "order:payment:pending",
+    ORDER_PAYMENT_COMPLETED = "order:payment:completed",
+    ORDER_PAYMENT_FAILED = "order:payment:failed",
+    ORDER_SHIPPING_UPDATED = "order:shipping:updated",
+    ORDER_READY_FOR_FULFILLMENT = "order:ready_for_fulfillment",
+    USER_LOGGED_IN = "auth:user:logged_in",
+    USER_LOGGED_OUT = "auth:user:logged_out",
+    USER_PASSWORD_CHANGED = "auth:user:password:changed",
+    USER_TOKEN_REVOKED = "auth:user:token:revoked"
+}
+//# sourceMappingURL=redis-channels.d.ts.map

@@ -1,0 +1,33 @@
+{
+  "files": [],
+  "references": [
+    { "path": "./packages/common" },
+    { "path": "./packages/services/auth-service" },
+    { "path": "./packages/services/cart-service" },
+    { "path": "./packages/services/inventory-service" },
+    { "path": "./packages/services/notification-service" },
+    { "path": "./packages/services/order-service" },
+    { "path": "./packages/services/payment-service" },
+    { "path": "./packages/services/product-service" },
+    { "path": "./packages/services/search-service" },
+    { "path": "./apps/web-frontend" },
+  ],
+  "compilerOptions": {
+    "target": "ES2021",
+    "module": "CommonJS",
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "rootDir": ".",
+    "paths": {
+      "@ecom/common/*": ["packages/common/src/*"]
+    },
+    "moduleResolution": "node",
+    "strict": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "baseUrl": ".",
+    
+  }
+}
